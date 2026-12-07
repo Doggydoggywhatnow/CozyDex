@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.svg" alt="SleepDex logo" width="120">
+  <img src="logo.svg" alt="CozyDex logo" width="120">
 </p>
 
 <h1 align="center">CozyDex</h1>
