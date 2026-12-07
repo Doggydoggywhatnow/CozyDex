@@ -2,7 +2,7 @@
   <img src="logo.svg" alt="SleepDex logo" width="120">
 </p>
 
-<h1 align="center">SleepDex</h1>
+<h1 align="center">CozyDex</h1>
 
 <p align="center">
   <strong>Every cozy thing, catalogued.</strong><br>
