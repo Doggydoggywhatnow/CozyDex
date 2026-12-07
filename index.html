@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SleepDex</title>
+<meta name="description" content="SleepDex: a field guide to every cozy thing. Blankets, tea, rain, cats, and the facts behind them.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="SleepDex">
+<meta property="og:description" content="A field guide to every cozy thing. Blankets, tea, rain, cats, and the facts behind them.">
+<meta property="og:image" content="logo.svg">
+</head>
+<body>
+<header>
+  <div class="container"><a class="logo" href="./"><img src="logo.svg" alt="" width="48" height="48"><span>Sleep<span>Dex</span></span></a></div>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <h1>Every <span class="hl">cozy</span> thing,<br>catalogued.</h1>
+    <p class="sub">Gotta rest 'em all.</p>
+    <div class="quotes">
+      <blockquote>
+        <p>“There is nothing like staying at home for real comfort.”</p>
+        <footer>Jane Austen, <em>Emma</em></footer>
+      </blockquote>
+      <blockquote>
+        <p>“If more of us valued food and cheer and song above hoarded gold, it would be a merrier world.”</p>
+        <footer>J. R. R. Tolkien, <em>The Hobbit</em></footer>
+      </blockquote>
+      <nav class="jump" aria-label="Sections">
+        <a href="#types">Types</a><a href="#dex">The Dex</a><a href="#legendary">Legendaries</a><a href="#moves">Moves</a>
+      </nav>
+      <p class="proof"><a class="btn" href="#dex">Open the SleepDex →</a></p>
+    </div>
+  </section>
+
+  <section id="types">
+    <h2>Cozy types</h2>
+    <div class="card">
+      <p>Every entry has one or two types. Some combinations are super effective against a long week.</p>
+      <p class="types"><span class="t warm">warm</span><span class="t soft">soft</span><span class="t sound">sound</span><span class="t snack">snack</span><span class="t place">place</span><span class="t critter">critter</span><span class="t weather">weather</span><span class="t light">light</span><span class="t legend">legendary</span></p>
+    </div>
+  </section>
+
+  <section id="dex">
+    <h2>The Dex</h2>
+    <p class="lead">Each entry comes with a field note, a real fact, and its base stats.</p>
+    <div class="dex">
+    <article class="card entry" id="no001">
+      <span class="no">#001</span>
+      <h3>Weighted Blanket</h3>
+      <div class="badges"><span class="t soft">soft</span></div>
+      <p class="flavor">Pins its trainer to the couch with gentle, inescapable force. Do not attempt to get up for a snack.</p>
+      <p class="fact">Weighted blankets are usually chosen at about 10% of the user's body weight.</p>
+      <ul class="stats"><li>Warmth<b style="--v:60%"></b><i>60</i></li><li>Softness<b style="--v:85%"></b><i>85</i></li><li>Calm<b style="--v:95%"></b><i>95</i></li></ul>
+      <p class="src">Source: <a href="https://en.wikipedia.org/wiki/Weighted_blanket">Wikipedia</a></p>
+    </article>
+    <article class="card entry" id="no002">
+      <span class="no">#002</span>
+      <h3>Hot Water Bottle</h3>
+      <div class="badges"><span class="t warm">warm</span></div>
+      <p class="flavor">Evolves from a cold rubber pouch when filled with boiling kettle water. Prefers to live at the foot of the bed.</p>
+      <p class="fact">The rubber hot water bottle was patented in 1903 by Croatian inventor Eduard Penkala, who also gave the world the mechanical pencil.</p>
+      <ul class="stats"><li>Warmth<b style="--v:95%"></b><i>95</i></li><li>Softness<b style="--v:55%"></b><i>55</i></li><li>Calm<b style="--v:70%"></b><i>70</i></li></ul>
+      <p class="src">Source: <a href="https://en.wikipedia.org/wiki/Hot_water_bottle">Wikipedia</a></p>
+    </article>
+    <article class="card entry" id="no003">
+      <span class="no">#003</span>
+      <h3>Cup of Tea</h3>
+      <div class="badges"><span class="t snack">snack</span><span class="t warm">warm</span></div>
+      <p class="flavor">Appears whenever someone says “let me put the kettle on.” Can resolve most minor crises.</p>
+      <p class="fact">After water, tea is the most widely consumed drink in the world.</p>
+      <ul class="stats"><li>Warmth<b style="--v:80%"></b><i>80</i></li><li>Softness<b style="--v:20%"></b><i>20</i></li><li>Calm<b style="--v:85%"></b><i>85</i></li></ul>
+      <p class="src">Source: <a href="https://en.wikipedia.org/wiki/Tea">Wikipedia</a></p>
+    </article>
+    <article class="card entry" id="no004">
+      <span class="no">#004</span>
+      <h3>Rain on the Window</h3>
+      <div class="badges"><span class="t weather">weather</span><span class="t sound">sound</span></div>
+      <p class="flavor">Only visible from indoors. Becomes far less cozy if you have to go out in it.</p>
+      <p class="fact">The earthy smell after rain has a name, <em>petrichor</em>, coined in 1964 by Australian scientists Isabel Joy Bear and Richard Thomas.</p>
+      <ul class="stats"><li>Warmth<b style="--v:30%"></b><i>30</i></li><li>Softness<b style="--v:10%"></b><i>10</i></li><li>Calm<b style="--v:95%"></b><i>95</i></li></ul>
+      <p class="src">Source: <a href="https://en.wikipedia.org/wiki/Petrichor">Wikipedia</a></p>
+    </article>
+    <article class="card entry" id="no005">
+      <span class="no">#005</span>
+      <h3>Purring Cat</h3>
+      <div class="badges"><span class="t critter">critter</span><span class="t sound">sound</span></div>
+      <p class="flavor">Settles on whatever you were about to use. Its rumble can be felt through a blanket.</p>
+      <p class="fact">Domestic cats purr at frequencies between about 25 and 150 hertz.</p>
+      <ul class="stats"><li>Warmth<b style="--v:75%"></b><i>75</i></li><li>Softness<b style="--v:90%"></b><i>90</i></li><li>Calm<b style="--v:90%"></b><i>90</i></li></ul>
+      <p class="src">Source: <a href="https://en.wikipedia.org/wiki/Purr">Wikipedia</a></p>
+    </article>
+    <article class="card entry" id="no006">
+      <span class="no">#006</span>
+      <h3>Crackling Fireplace</h3>
+      <div class="badges"><span class="t warm">warm</span><span class="t light">light</span></div>
+      <p class="flavor">Gathers people in a half-circle without being asked. Hums with pops and hisses.</p>
+      <p class="fact">The Latin word for hearth is <em>focus</em>, because the fire was the center of the home.</p>
+      <ul class="stats"><li>Warmth<b style="--v:100%"></b><i>100</i></li><li>Softness<b style="--v:15%"></b><i>15</i></li><li>Calm<b style="--v:80%"></b><i>80</i></li></ul>
+      <p class="src">Source: <a href="https://en.wiktionary.org/wiki/focus#Latin">Wiktionary</a></p>
+    </article>
+    <article class="card entry" id="no007">
+      <span class="no">#007</span>
+      <h3>Wool Socks</h3>
+      <div class="badges"><span class="t soft">soft</span><span class="t warm">warm</span></div>
+      <p class="flavor">Usually found in a mismatched pair. Grants immunity to cold kitchen tiles.</p>
+      <p class="fact">Wool can absorb around a third of its own weight in moisture, which is why it keeps feet warm even when damp.</p>
+      <ul class="stats"><li>Warmth<b style="--v:80%"></b><i>80</i></li><li>Softness<b style="--v:75%"></b><i>75</i></li><li>Calm<b style="--v:55%"></b><i>55</i></li></ul>
+      <p class="src">Source: <a href="https://en.wikipedia.org/wiki/Wool">Wikipedia</a></p>
+    </article>
+    <article class="card entry" id="no008">
+      <span class="no">#008</span>
+      <h3>Fairy Lights</h3>
+      <div class="badges"><span class="t light">light</span></div>
+      <p class="flavor">Migrates out of the attic every winter. Some trainers keep theirs up all year, and that is fine.</p>
+      <p class="fact">The first electric Christmas tree lights were strung up in 1882 by Edward H. Johnson, a colleague of Thomas Edison.</p>
+      <ul class="stats"><li>Warmth<b style="--v:25%"></b><i>25</i></li><li>Softness<b style="--v:10%"></b><i>10</i></li><li>Calm<b style="--v:85%"></b><i>85</i></li></ul>
+      <p class="src">Source: <a href="https://en.wikipedia.org/wiki/Christmas_lights">Wikipedia</a></p>
+    </article>
+    <article class="card entry" id="no009">
+      <span class="no">#009</span>
+      <h3>Kotatsu</h3>
+      <div class="badges"><span class="t place">place</span><span class="t warm">warm</span></div>
+      <p class="flavor">A low table with a heater underneath and a heavy quilt on top. Once entered, almost impossible to leave.</p>
+      <p class="fact">The kotatsu comes from Japan, where the earliest versions were heated with charcoal.</p>
+      <ul class="stats"><li>Warmth<b style="--v:95%"></b><i>95</i></li><li>Softness<b style="--v:80%"></b><i>80</i></li><li>Calm<b style="--v:90%"></b><i>90</i></li></ul>
+      <p class="src">Source: <a href="https://en.wikipedia.org/wiki/Kotatsu">Wikipedia</a></p>
+    </article>
+    <article class="card entry" id="no010">
+      <span class="no">#010</span>
+      <h3>Sleepy Koala</h3>
+      <div class="badges"><span class="t critter">critter</span></div>
+      <p class="flavor">Wedged into the fork of a eucalyptus tree. Has not moved in some time and has no plans to.</p>
+      <p class="fact">Koalas can sleep up to 20 hours a day, largely because their eucalyptus diet gives them very little energy.</p>
+      <ul class="stats"><li>Warmth<b style="--v:40%"></b><i>40</i></li><li>Softness<b style="--v:85%"></b><i>85</i></li><li>Calm<b style="--v:100%"></b><i>100</i></li></ul>
+      <p class="src">Source: <a href="https://en.wikipedia.org/wiki/Koala">Wikipedia</a></p>
+    </article>
+    <article class="card entry" id="no011">
+      <span class="no">#011</span>
+      <h3>Afternoon Nap</h3>
+      <div class="badges"><span class="t soft">soft</span></div>
+      <p class="flavor">Ambushes people on the couch around 3 p.m. Best kept short, unless it&#x27;s a Sunday.</p>
+      <p class="fact">A NASA study found that a 26-minute nap improved pilots' performance by 34% and alertness by 54%.</p>
+      <ul class="stats"><li>Warmth<b style="--v:50%"></b><i>50</i></li><li>Softness<b style="--v:70%"></b><i>70</i></li><li>Calm<b style="--v:95%"></b><i>95</i></li></ul>
+      <p class="src">Source: <a href="https://en.wikipedia.org/wiki/Nap">Wikipedia</a></p>
+    </article>
+    <article class="card entry" id="no012">
+      <span class="no">#012</span>
+      <h3>Hammock</h3>
+      <div class="badges"><span class="t place">place</span></div>
+      <p class="flavor">Strung between two trees, it sways gently. Getting in gracefully is an advanced skill.</p>
+      <p class="fact">The word <em>hammock</em> comes from the Taíno word <em>hamaca</em>; hammocks were first made in Central and South America.</p>
+      <ul class="stats"><li>Warmth<b style="--v:45%"></b><i>45</i></li><li>Softness<b style="--v:70%"></b><i>70</i></li><li>Calm<b style="--v:90%"></b><i>90</i></li></ul>
+      <p class="src">Source: <a href="https://en.wikipedia.org/wiki/Hammock">Wikipedia</a></p>
+    </article>
+    <article class="card entry" id="no013">
+      <span class="no">#013</span>
+      <h3>Pajamas</h3>
+      <div class="badges"><span class="t soft">soft</span></div>
+      <p class="flavor">Worn after 6 p.m. or on any day with no plans. Some have feet.</p>
+      <p class="fact"><em>Pajama</em> comes from the Hindi-Urdu <em>pāy-jāma</em>, meaning “leg garment.”</p>
+      <ul class="stats"><li>Warmth<b style="--v:65%"></b><i>65</i></li><li>Softness<b style="--v:85%"></b><i>85</i></li><li>Calm<b style="--v:75%"></b><i>75</i></li></ul>
+      <p class="src">Source: <a href="https://en.wikipedia.org/wiki/Pajamas">Wikipedia</a></p>
+    </article>
+    <article class="card entry" id="no014">
+      <span class="no">#014</span>
+      <h3>Snow Day</h3>
+      <div class="badges"><span class="t weather">weather</span></div>
+      <p class="flavor">Shows up overnight without warning and cancels everything. The whole street goes quiet.</p>
+      <p class="fact">Fresh, fluffy snow absorbs sound, which is why the world sounds hushed after a snowfall.</p>
+      <ul class="stats"><li>Warmth<b style="--v:10%"></b><i>10</i></li><li>Softness<b style="--v:60%"></b><i>60</i></li><li>Calm<b style="--v:95%"></b><i>95</i></li></ul>
+      <p class="src">Source: <a href="https://en.wikipedia.org/wiki/Snow">Wikipedia</a></p>
+    </article>
+    <article class="card entry" id="no015">
+      <span class="no">#015</span>
+      <h3>Bowl of Soup</h3>
+      <div class="badges"><span class="t snack">snack</span><span class="t warm">warm</span></div>
+      <p class="flavor">Shows up when its trainer is sick. Steam rising from it restores a little HP each spoonful.</p>
+      <p class="fact">Chicken soup was recommended for colds by the physician Maimonides as early as the 12th century.</p>
+      <ul class="stats"><li>Warmth<b style="--v:90%"></b><i>90</i></li><li>Softness<b style="--v:30%"></b><i>30</i></li><li>Calm<b style="--v:80%"></b><i>80</i></li></ul>
+      <p class="src">Source: <a href="https://en.wikipedia.org/wiki/Chicken_soup">Wikipedia</a></p>
+    </article>
+    <article class="card entry" id="no016">
+      <span class="no">#016</span>
+      <h3>Sauna</h3>
+      <div class="badges"><span class="t place">place</span><span class="t warm">warm</span></div>
+      <p class="flavor">A wooden room that gets very, very hot. Traditionally followed by jumping into a cold lake.</p>
+      <p class="fact">Finland has about 3 million saunas for its 5.5 million people.</p>
+      <ul class="stats"><li>Warmth<b style="--v:100%"></b><i>100</i></li><li>Softness<b style="--v:20%"></b><i>20</i></li><li>Calm<b style="--v:85%"></b><i>85</i></li></ul>
+      <p class="src">Source: <a href="https://en.wikipedia.org/wiki/Sauna">Wikipedia</a></p>
+    </article>
+    <article class="card entry" id="no017">
+      <span class="no">#017</span>
+      <h3>Hot Cocoa</h3>
+      <div class="badges"><span class="t snack">snack</span><span class="t warm">warm</span></div>
+      <p class="flavor">Best with marshmallows, which float on top. Tastes better after coming in from the cold.</p>
+      <p class="fact">People in Mesoamerica, including the Maya, were drinking chocolate around 2,500 to 3,000 years ago.</p>
+      <ul class="stats"><li>Warmth<b style="--v:90%"></b><i>90</i></li><li>Softness<b style="--v:40%"></b><i>40</i></li><li>Calm<b style="--v:80%"></b><i>80</i></li></ul>
+      <p class="src">Source: <a href="https://en.wikipedia.org/wiki/Hot_chocolate">Wikipedia</a></p>
+    </article>
+    <article class="card entry" id="no018">
+      <span class="no">#018</span>
+      <h3>Stack of Unread Books</h3>
+      <div class="badges"><span class="t place">place</span></div>
+      <p class="flavor">Grows a little taller after every bookshop visit. Very rarely shrinks.</p>
+      <p class="fact">Japanese has a word for buying books and letting them pile up unread: <em>tsundoku</em>.</p>
+      <ul class="stats"><li>Warmth<b style="--v:20%"></b><i>20</i></li><li>Softness<b style="--v:25%"></b><i>25</i></li><li>Calm<b style="--v:80%"></b><i>80</i></li></ul>
+      <p class="src">Source: <a href="https://en.wikipedia.org/wiki/Tsundoku">Wikipedia</a></p>
+    </article>
+    <article class="card entry" id="no019">
+      <span class="no">#019</span>
+      <h3>Brown Noise</h3>
+      <div class="badges"><span class="t sound">sound</span></div>
+      <p class="flavor">A deep, steady rumble, like a distant waterfall. Drowns out the neighbors.</p>
+      <p class="fact">Brown noise is named after Brownian motion (and the botanist Robert Brown), not the color.</p>
+      <ul class="stats"><li>Warmth<b style="--v:20%"></b><i>20</i></li><li>Softness<b style="--v:50%"></b><i>50</i></li><li>Calm<b style="--v:90%"></b><i>90</i></li></ul>
+      <p class="src">Source: <a href="https://en.wikipedia.org/wiki/Brownian_noise">Wikipedia</a></p>
+    </article>
+    <article class="card entry" id="no020">
+      <span class="no">#020</span>
+      <h3>Candle</h3>
+      <div class="badges"><span class="t light">light</span><span class="t warm">warm</span></div>
+      <p class="flavor">Flickers softly on a windowsill. Smells like “Autumn Cabin” or “Clean Linen,” whatever those are.</p>
+      <p class="fact">Before electric light, candles were made from tallow (animal fat), which smoked and smelled; beeswax candles were a luxury.</p>
+      <ul class="stats"><li>Warmth<b style="--v:55%"></b><i>55</i></li><li>Softness<b style="--v:10%"></b><i>10</i></li><li>Calm<b style="--v:85%"></b><i>85</i></li></ul>
+      <p class="src">Source: <a href="https://en.wikipedia.org/wiki/Candle">Wikipedia</a></p>
+    </article>
+    </div>
+  </section>
+
+  <section id="legendary">
+    <h2>Legendaries</h2>
+    <p class="lead">Rarely seen. Impossible to forget.</p>
+    <div class="dex">
+    <article class="card entry legendary" id="no151">
+      <span class="no">#151</span>
+      <h3>Hygge</h3>
+      <div class="badges"><span class="t legend">legendary</span><span class="t warm">warm</span><span class="t light">light</span></div>
+      <p class="flavor">Not one cozy thing but all of them together: candles, company, and nowhere to be. Native to Denmark.</p>
+      <p class="fact"><em>Hygge</em> is a Danish and Norwegian word for a mood of coziness and contentment. It was shortlisted for the Oxford Dictionaries Word of the Year in 2016.</p>
+      <ul class="stats"><li>Warmth<b style="--v:100%"></b><i>100</i></li><li>Softness<b style="--v:100%"></b><i>100</i></li><li>Calm<b style="--v:100%"></b><i>100</i></li></ul>
+      <p class="src">Source: <a href="https://en.wikipedia.org/wiki/Hygge">Wikipedia</a></p>
+    </article>
+    <article class="card entry legendary" id="no152">
+      <span class="no">#152</span>
+      <h3>Sunday With Nowhere to Be</h3>
+      <div class="badges"><span class="t legend">legendary</span><span class="t soft">soft</span></div>
+      <p class="flavor">Said to appear once every few weeks. No alarm, no plans, a second coffee in bed. Trainers who sight it should stay very still and say nothing about Monday.</p>
+      <p class="fact">There is no source for this one. You'll know it when you see it.</p>
+      <ul class="stats"><li>Warmth<b style="--v:90%"></b><i>90</i></li><li>Softness<b style="--v:95%"></b><i>95</i></li><li>Calm<b style="--v:100%"></b><i>100</i></li></ul>
+      <p class="src">Source: every trainer, ever</p>
+    </article>
+    </div>
+  </section>
+
+  <section id="moves">
+    <h2>Moves to learn</h2>
+    <div class="card">
+      <ul class="moves">
+        <li><strong>Same Time Tomorrow</strong><span>Go to bed and wake up at about the same time every day, weekends included.</span></li>
+        <li><strong>Lights Out</strong><span>Keep the bedroom dark, quiet, and a little cool.</span></li>
+        <li><strong>Screen Sleep</strong><span>Put the phone down a while before bed. Bright screens tell your brain it's still daytime.</span></li>
+        <li><strong>Caffeine Curfew</strong><span>Skip coffee and other caffeine in the late afternoon and evening.</span></li>
+        <li><strong>Wind Down</strong><span>Keep a calm routine before bed, like a warm bath, a book, or a cup of caffeine-free tea.</span></li>
+        <li><strong>Bed Is for Sleep</strong><span>If you can't sleep after about 20 minutes, get up and do something quiet until you feel sleepy.</span></li>
+      </ul>
+      <p class="src">Source: <a href="https://en.wikipedia.org/wiki/Sleep_hygiene">Wikipedia: Sleep hygiene</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site">No scripts. No tracking. Just blankets.</footer>
+</body>
+</html>
