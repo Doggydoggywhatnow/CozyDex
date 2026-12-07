@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://doggydoggywhatnow.github.io/SleepDex/"><b>🌐 Visit the site</b></a>
+  <a href="https://doggydoggywhatnow.github.io/CozyDex/"><b>🌐 Visit the site</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/Doggydoggywhatnow/SleepDex">Repository</a>
+  <a href="https://github.com/Doggydoggywhatnow/CozyDex">Repository</a>
 </p>
 
 ---
